@@ -138,3 +138,4 @@ Se il payload richiesto da Gsped ha campi diversi, adatta la mappatura in:
 
 Questo permette di gestire in osCommerce retry, log e fallback in modo centralizzato.
 # gsped-sdk
+# gsped-sdk
